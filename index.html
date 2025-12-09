@@ -1,0 +1,410 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>AGENCIA DE VIAGEM
+    
+    </title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- NAVBAR -->
+<header class="navbar">
+    <div class="nav-inner">
+        <div class="brand">
+            <img src="assets/logo.png" alt="viatours logo" onerror="this.style.display='none'">
+            <span class="brand-text">viatours</span>
+        </div>
+
+        <nav class="nav-links">
+            <a href="#">Destinations</a>
+            <a href="#">Activities</a>
+            <a href="#">USD</a>
+        </nav>
+
+        <div class="nav-actions">
+            <a class="sign" href="#">Sign in</a>
+            <button class="btn-primary">Log in</button>
+        </div>
+    </div>
+</header>
+
+<!-- HERO -->
+<section class="hero">
+    <!-- use user's hero image; if missing, background shows placeholder -->
+    <div class="hero-bg" style="background-image: url('assets/image-6.png');"></div>
+
+    <div class="hero-content">
+        <h1>Your world of joy</h1>
+        <p class="hero-sub">From local escapes to far-flung adventures, find what makes you happy anytime, anywhere</p>
+
+        <form class="search-box" action="#" role="search">
+            <div class="search-field">
+                <label class="sr-only">Where</label>
+                <input type="text" placeholder="Where" />
+            </div>
+            <div class="search-field">
+                <label class="sr-only">When</label>
+                <input type="text" placeholder="From date" />
+            </div>
+            <div class="search-field">
+                <label class="sr-only">Type</label>
+                <input type="text" placeholder="Type" />
+            </div>
+            <button class="btn-primary" type="submit">Search</button>
+        </form>
+    </div>
+</section>
+
+<main>
+
+    <!-- WHY CHOOSE TOURZ -->
+    <section class="why">
+        <div class="container">
+            <h2 class="section-title">Why choose Tourz</h2>
+
+            <div class="why-grid">
+                <div class="why-item">
+                    <!-- using original filename the way you wanted -->
+                    <img src="assets/ticket.svg fill.png" alt="icon" onerror="this.classList.add('placeholder-icon')">
+                    <h3>Ultimate flexibility</h3>
+                    <p>You’re in control, with free cancellation and payment options to satisfy any plan or budget.</p>
+                </div>
+
+                <div class="why-item">
+                    <img src="assets/hot-air-balloon.svg fill.png" alt="icon" onerror="this.classList.add('placeholder-icon')">
+                    <h3>Memorable experiences</h3>
+                    <p>Browse and book tours and activities so incredible, you’ll want to tell your friends.</p>
+                </div>
+
+                <div class="why-item">
+                    <img src="assets/diamond.svg fill.png" alt="icon" onerror="this.classList.add('placeholder-icon')">
+                    <h3>Quality at our core</h3>
+                    <p>High-quality standards. Millions of reviews. A Tripadvisor company.</p>
+                </div>
+
+                <div class="why-item">
+                    <img src="assets/medal.svg fill.png" alt="icon" onerror="this.classList.add('placeholder-icon')">
+                    <h3>Award-winning support</h3>
+                    <p>New price? New plan? No problem. We’re here to help 24/7.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- TRENDING DESTINATIONS (horizontal) -->
+    <section class="trending-dest">
+        <div class="container">
+            <div class="section-head">
+                <h2 class="section-title">Trending destinations</h2>
+                <a class="see-all" href="#">See all</a>
+            </div>
+
+            <div class="trend-scroll">
+                <!-- all images use your existing assets; if missing, show placeholder -->
+                <div class="trend-item"><img src="assets/div.featureImage__image.png" alt=""><p>Paris</p><span>100+ tours</span></div>
+                <div class="trend-item"><img src="assets/div.featureImage__image-1.png" alt=""><p>Singapore</p><span>300+ tours</span></div>
+                <div class="trend-item"><img src="assets/div.featureImage__image-2.png" alt=""><p>Rome</p><span>400+ tours</span></div>
+                <div class="trend-item"><img src="assets/div.featureImage__image-3.png" alt=""><p>Bangkok</p><span>100+ tours</span></div>
+                <div class="trend-item"><img src="assets/div.featureImage__image-4.png" alt=""><p>Bali</p><span>600+ tours</span></div>
+                <div class="trend-item"><img src="assets/div.featureImage__image-5.png" alt=""><p>Phuket</p><span>200+ tours</span></div>
+                <div class="trend-item"><img src="assets/div.featureImage__image-6.png" alt=""><p>Tokyo</p><span>700+ tours</span></div>
+                <div class="trend-item"><img src="assets/div.featureImage__image-7.png" alt=""><p>Cappadocia</p><span>900+ tours</span></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FIND POPULAR TOURS -->
+    <section class="popular">
+        <div class="container">
+            <div class="section-head">
+                <h2 class="section-title">Find Popular Tours</h2>
+                <a class="see-all" href="#">See all</a>
+            </div>
+
+            <div class="tour-grid small-grid">
+                <!-- 8 cards as requested; using your images where available -->
+                <article class="tour-card">
+                    <div class="card-media">
+                        <img src="assets/div.tourCard__image.png" alt="">
+                    </div>
+                    <div class="card-body">
+                        <p class="card-location">Paris, France</p>
+                        <h3 class="card-title">Centipede Tour - Guided Arizona Desert tour by ATV</h3>
+                        <div class="card-meta">
+                            <span>4.8 (243)</span>
+                            <span>•</span>
+                            <span>4 days</span>
+                        </div>
+                        <div class="card-price">From $189.25</div>
+                    </div>
+                </article>
+
+                <article class="tour-card">
+                    <div class="card-media">
+                        <img src="assets/div.tourCard__image-6.png" alt="">
+                    </div>
+                    <div class="card-body">
+                        <p class="card-location">New York, USA</p>
+                        <h3 class="card-title">Molokini and Turtle Town Snorkeling Adventure Aboard</h3>
+                        <div class="card-meta"><span>4.8 (243)</span><span>•</span><span>4 days</span></div>
+                        <div class="card-price">From $225</div>
+                    </div>
+                </article>
+
+                <article class="tour-card">
+                    <div class="card-media">
+                        <img src="assets/div.tourCard__image-7.png" alt="">
+                    </div>
+                    <div class="card-body">
+                        <p class="card-location">London, UK</p>
+                        <h3 class="card-title">Westminster Walking Tour & Westminster Abbey Entry</h3>
+                        <div class="card-meta"><span>4.8 (243)</span><span>•</span><span>4 days</span></div>
+                        <div class="card-price">From $943</div>
+                    </div>
+                </article>
+
+                <article class="tour-card">
+                    <div class="card-media">
+                        <img src="assets/div.tourCard__image-1.png" alt="">
+                    </div>
+                    <div class="card-body">
+                        <p class="card-location">New York, USA</p>
+                        <h3 class="card-title">All Inclusive Ultimate Circle Island Day Tour with Lunch</h3>
+                        <div class="card-meta"><span>4.8 (243)</span><span>•</span><span>4 days</span></div>
+                        <div class="card-price">From $771</div>
+                    </div>
+                </article>
+
+                <article class="tour-card">
+                    <div class="card-media">
+                        <img src="assets/div.tourCard__image-2.png" alt="">
+                    </div>
+                    <div class="card-body">
+                        <p class="card-location">Paris, France</p>
+                        <h3 class="card-title">Space Center Houston Admission Ticket</h3>
+                        <div class="card-meta"><span>4.8 (243)</span><span>•</span><span>4 days</span></div>
+                        <div class="card-price">From $189.25</div>
+                    </div>
+                </article>
+
+                <article class="tour-card">
+                    <div class="card-media">
+                        <img src="assets/div.tourCard__image-3.png" alt="">
+                    </div>
+                    <div class="card-body">
+                        <p class="card-location">New York, USA</p>
+                        <h3 class="card-title">Clear Kayak Tour of Shell Key Preserve and Tampa Bay</h3>
+                        <div class="card-meta"><span>4.8 (243)</span><span>•</span><span>4 days</span></div>
+                        <div class="card-price">From $225</div>
+                    </div>
+                </article>
+
+                <article class="tour-card">
+                    <div class="card-media">
+                        <img src="assets/div.tourCard__image-4.png" alt="">
+                    </div>
+                    <div class="card-body">
+                        <p class="card-location">London, UK</p>
+                        <h3 class="card-title">History and Hauntings of Salem Guided Walking Tour</h3>
+                        <div class="card-meta"><span>4.8 (243)</span><span>•</span><span>4 days</span></div>
+                        <div class="card-price">From $943</div>
+                    </div>
+                </article>
+
+                <article class="tour-card">
+                    <div class="card-media">
+                        <img src="assets/div.tourCard__image-5.png" alt="">
+                    </div>
+                    <div class="card-body">
+                        <p class="card-location">New York, USA</p>
+                        <h3 class="card-title">Mauna Kea Summit Sunset and Stars Tour</h3>
+                        <div class="card-meta"><span>4.8 (243)</span><span>•</span><span>4 days</span></div>
+                        <div class="card-price">From $771</div>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- DISCOUNT HERO BANNER -->
+    <section class="discount-hero">
+        <div class="container promo">
+            <div class="promo-left">
+                <h2>Grab up to <span>35% off</span><br>on your favorite Destination</h2>
+                <p>Limited-time offer. Don’t miss it!</p>
+                <button class="btn-primary">Unlock Now</button>
+            </div>
+            <div class="promo-right">
+                <div class="promo-image" style="background-image: url('assets/image-2.png')"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- POPULAR THINGS TO DO -->
+    <section class="popular-things">
+        <div class="container">
+            <div class="section-head">
+                <h2 class="section-title">Popular things to do</h2>
+                <a class="see-all" href="#">See all</a>
+            </div>
+
+            <div class="things-grid">
+                <!-- use existing images if present, otherwise placeholders -->
+                <div class="thing-card"><img src="assets/div.featureImage__image-4.png" alt=""><p>City tours</p></div>
+                <div class="thing-card"><img src="assets/div.featureImage__image-6.png" alt=""><p>Nature tours</p></div>
+                <div class="thing-card"><img src="assets/div.tourCard__image-1.png" alt=""><p>Museum tours</p></div>
+                <div class="thing-card"><img src="assets/div.tourCard__image-3.png" alt=""><p>Beach tours</p></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- TOP TRENDING -->
+    <section class="top-trending">
+        <div class="container">
+            <div class="section-head">
+                <h2 class="section-title">Top Trending</h2>
+                <a class="see-all" href="#">See all</a>
+            </div>
+
+            <div class="trend-grid">
+                <article class="trend-card">
+                    <img src="assets/div.tourCard__image.png" alt="">
+                    <div class="trend-body">
+                        <p class="card-location">Paris, France</p>
+                        <h4>Centipede Tour - ATV Desert Tour</h4>
+                        <div class="card-meta"><span>4.8 (243)</span><span>•</span><span>4 days</span></div>
+                        <div class="card-price">From $189.25</div>
+                    </div>
+                </article>
+
+                <article class="trend-card">
+                    <img src="assets/div.tourCard__image-6.png" alt="">
+                    <div class="trend-body">
+                        <p class="card-location">New York, USA</p>
+                        <h4>Molokini Snorkeling Adventure</h4>
+                        <div class="card-meta"><span>4.8 (243)</span><span>•</span><span>4 days</span></div>
+                        <div class="card-price">From $225</div>
+                    </div>
+                </article>
+
+                <article class="trend-card">
+                    <img src="assets/div.tourCard__image-7.png" alt="">
+                    <div class="trend-body">
+                        <p class="card-location">London, UK</p>
+                        <h4>Westminster Walking Tour</h4>
+                        <div class="card-meta"><span>4.8 (243)</span><span>•</span><span>4 days</span></div>
+                        <div class="card-price">From $943</div>
+                    </div>
+                </article>
+
+                <article class="trend-card">
+                    <img src="assets/div.tourCard__image-1.png" alt="">
+                    <div class="trend-body">
+                        <p class="card-location">New York, USA</p>
+                        <h4>Circle Island Day Tour</h4>
+                        <div class="card-meta"><span>4.8 (243)</span><span>•</span><span>4 days</span></div>
+                        <div class="card-price">From $771</div>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- CUSTOMER REVIEWS (simple) -->
+    <section class="reviews">
+        <div class="container">
+            <h2 class="section-title">Customer Reviews</h2>
+
+            <div class="review-wrap">
+                <div class="review-card">
+                    <img class="reviewer" src="assets/image.png" alt="">
+                    <p class="review-text">I had an amazing experience with this company. The service was top-notch, and the staff was incredibly friendly. I highly recommend their tours!</p>
+                    <p class="review-author">— John Smith</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- APP BANNER -->
+    <section class="app-banner">
+        <div class="container app-inner">
+            <div class="app-left">
+                <h2>Get 5% off your 1st app booking</h2>
+                <p>By booking through our app, you can earn more rewards.</p>
+                <form class="email-box" action="#"><input type="email" placeholder="Enter your email"><button class="btn-primary">Send</button></form>
+            </div>
+            <div class="app-right">
+                <div class="app-image" style="background-image:url('assets/image-2.png')"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- TRAVEL ARTICLES -->
+    <section class="articles">
+        <div class="container">
+            <div class="section-head">
+                <h2 class="section-title">Travel Articles</h2>
+                <a class="see-all" href="#">See all</a>
+            </div>
+
+            <div class="articles-grid">
+                <article class="article-card">
+                    <img src="assets/div.featureImage__image-2.png" alt="">
+                    <h4>Kenya vs Tanzania Safari: The Better African Safari Experience</h4>
+                    <p class="article-meta">By Admin • Nov 2023</p>
+                </article>
+
+                <article class="article-card">
+                    <img src="assets/div.featureImage__image-3.png" alt="">
+                    <h4>Top 10 Beaches for an Unforgettable Getaway</h4>
+                    <p class="article-meta">By Admin • Jul 2023</p>
+                </article>
+
+                <article class="article-card">
+                    <img src="assets/div.featureImage__image.png" alt="">
+                    <h4>How to Plan the Perfect Island Hopping Holiday</h4>
+                    <p class="article-meta">By Admin • May 2023</p>
+                </article>
+            </div>
+        </div>
+    </section>
+
+</main>
+
+<!-- FOOTER -->
+<footer class="site-footer">
+    <div class="container footer-grid">
+        <div class="footer-col">
+            <h4>Contact</h4>
+            <p>123 Example Street, City</p>
+            <p>help@viatours.com</p>
+        </div>
+        <div class="footer-col">
+            <h4>Company</h4>
+            <a href="#">About Us</a>
+            <a href="#">Careers</a>
+            <a href="#">Press</a>
+        </div>
+        <div class="footer-col">
+            <h4>Support</h4>
+            <a href="#">Help Center</a>
+            <a href="#">Cancellation</a>
+            <a href="#">Terms</a>
+        </div>
+        <div class="footer-col">
+            <h4>Newsletter</h4>
+            <p>Subscribe for the latest deals</p>
+            <form class="newsletter"><input type="email" placeholder="Email"><button class="btn-primary">Subscribe</button></form>
+        </div>
+    </div>
+
+    <div class="footer-bottom">
+        <p>© Viatours 2024</p>
+    </div>
+</footer>
+
+</body>
+</html>
